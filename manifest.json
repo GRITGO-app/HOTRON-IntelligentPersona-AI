@@ -2,7 +2,7 @@
   "name": "HOTRON-IntelligentPersona-AI",
   "short_name": "HOTRON",
   "description": "Personal AI Assistant",
-  "start_url": "/HOTRON-v2/",
+  "start_url": "/HOTRON-IntelligentPersona-AI/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
